@@ -1,0 +1,20 @@
+{
+  "name": "gh_pr_rev_md",
+  "package": "gh-pr-rev-md",
+  "version": "1.0.0",
+  "title": "مكتبة gh_pr_rev_md — مكتبة gh_pr_rev_md للغة APL للغة APL",
+  "description": "مكتبة gh_pr_rev_md للغة APL. كلمات عربية للغة APL تلف حزمة gh_pr_rev_md.",
+  "entry": "gh_pr_rev_md_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gh-pr-rev-md"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gh_pr_rev_md"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gh_pr_rev_md"
+}
